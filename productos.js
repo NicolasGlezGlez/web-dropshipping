@@ -15,8 +15,8 @@ const PRODUCTOS = [
     ],
     imagen: (color) => `img/oso-${color ?? 'rojo'}.svg`,
     formatos: [
-      { id: 'uno', nombre: '1 oso', precio: 40, unidades: 1 },
-      { id: 'dos', nombre: 'Pack de 2 osos', precio: 60, unidades: 2 },
+      { id: 'uno', nombre: '1 oso', precio: 24.9, unidades: 1 },
+      { id: 'dos', nombre: 'Pack de 2 osos', precio: 39.9, unidades: 2 },
     ],
     datos: [['Altura', '25 cm'], ['Caja de regalo', 'No incluida']],
   },
@@ -30,7 +30,7 @@ const PRODUCTOS = [
       { id: 'blanco', nombre: 'Blanco marfil', muestra: '#fffaf0' },
     ],
     imagen: (color) => `img/cupula-${color ?? 'rojo'}.svg`,
-    formatos: [{ id: 'unico', nombre: 'Único', precio: null, unidades: 1 }],
+    formatos: [{ id: 'unico', nombre: 'Único', precio: 29.9, unidades: 1 }],
     datos: [['Altura', '20 cm'], ['Diámetro de la base', '9 cm'], ['Material', 'Tela, cristal y madera']],
   },
   {
@@ -39,7 +39,7 @@ const PRODUCTOS = [
     resumen: 'Una rosa arriba y un cajón para joyas debajo.',
     texto: ['Una rosa artificial bajo una tapa transparente y, debajo, un cajón para guardar anillos, broches o cadenas finas.', 'Viene con una bolsa de regalo a juego.'],
     imagen: () => 'img/joyero.svg',
-    formatos: [{ id: 'unico', nombre: 'Único', precio: null, unidades: 1 }],
+    formatos: [{ id: 'unico', nombre: 'Único', precio: 24.9, unidades: 1 }],
     datos: [['Medidas', '7 x 7 x 10 cm'], ['Material', 'Plástico y resina'], ['Bolsa de regalo', 'Incluida'], ['Joyas', 'No incluidas']],
   },
 ];
