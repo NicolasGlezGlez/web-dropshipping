@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto | Provisional</title>
+  <meta name="description" content="Escríbenos.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="img/oso-rojo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="estilos.css">
+  <script src="productos.js" defer></script>
+  <script src="tienda.js" defer></script>
+</head>
+<body>
+  <p class="aviso">Maqueta: no se puede comprar. El nombre, los precios y los dibujos son provisionales.</p>
+  <header class="cabecera">
+    <div class="ancho">
+      <a class="marca" href="index.html">Provisional</a>
+      <nav aria-label="Principal">
+        <a class="inicio" href="index.html">Inicio</a>
+        <a href="regalos.html">Regalos</a>
+        <a href="contacto.html" aria-current="page">Contacto</a>
+        <a href="carrito.html">Carrito (<span data-contador>0</span>)</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="pagina ancho">
+      <h1>Contacto</h1>
+      <p>¿Dudas con un pedido o antes de comprar? Escríbenos y te respondemos por correo.</p>
+      <form class="formulario" id="contacto">
+        <div><label class="etiqueta" for="nombre">Nombre</label><input id="nombre" name="nombre" autocomplete="name" required></div>
+        <div><label class="etiqueta" for="correo">Correo</label><input id="correo" name="correo" type="email" autocomplete="email" required></div>
+        <div><label class="etiqueta" for="mensaje">Mensaje</label><textarea id="mensaje" name="mensaje" rows="6" required></textarea></div>
+        <button class="boton" type="submit">Enviar mensaje</button>
+        <p class="nota" id="nota-contacto" role="status" hidden>No se ha enviado: esto es una maqueta. En la tienda, Shopify te lo mandará por correo.</p>
+      </form>
+    </div>
+  </main>
+  <footer class="pie">
+    <div class="ancho">
+      <span class="marca">Provisional</span>
+      <a href="regalos.html">Regalos</a>
+      <a href="contacto.html">Contacto</a>
+      <span class="pendiente">Textos legales pendientes</span>
+    </div>
+  </footer>
+</body>
+</html>

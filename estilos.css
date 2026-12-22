@@ -1,0 +1,132 @@
+/* Colores y fuentes iguales a los del tema de Shopify, para pasarlo sin sorpresas. */
+@font-face { font-family: 'Abril Fatface'; src: url(fuentes/abril-fatface.woff2) format('woff2'); font-display: swap; }
+@font-face { font-family: Outfit; src: url(fuentes/outfit.woff2) format('woff2'); font-weight: 100 900; font-display: swap; }
+:root { --papel: #fff4f5; --rosa: #ffdde2; --tinta: #32060f; --rojo: #b3092f; --margen: clamp(1.25rem, 4vw, 3.5rem); }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--papel); color: var(--tinta); font: 400 1.125rem/1.55 Outfit, sans-serif; min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1; }
+h1, h2, .precio { font-family: 'Abril Fatface', serif; font-weight: 400; line-height: 1; margin: 0; text-wrap: balance; }
+h2 { font-size: clamp(2.5rem, 5.5vw, 4.5rem); }
+h3, p, dl, dd { margin: 0; }
+a { color: inherit; text-underline-offset: 4px; }
+img { display: block; max-width: 100%; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+.ancho { width: 100%; max-width: 84rem; margin-inline: auto; padding-inline: var(--margen); }
+.oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.boton { display: inline-flex; align-items: center; justify-content: center; min-height: 3.25rem; padding: .6rem 2rem; border: 0; border-radius: 99px; background: var(--rojo); color: var(--papel); font: 600 1.125rem/1.2 Outfit, sans-serif; text-decoration: none; cursor: pointer; transition: background .15s; }
+.boton:hover { background: var(--tinta); }
+.boton:disabled { background: var(--rosa); color: var(--tinta); cursor: default; }
+.boton.claro { background: var(--papel); color: var(--rojo); }
+.boton.claro:hover { background: var(--rosa); }
+.pendiente { background: #ffe27a; color: var(--tinta); padding: .05em .45em; border-radius: 4px; }
+
+.aviso { background: var(--tinta); color: var(--papel); text-align: center; padding: .5rem 1rem; font-size: 1rem; }
+.cabecera .ancho { display: flex; align-items: center; gap: .5rem 2rem; padding-block: 1.1rem; }
+.marca { font: 400 1.6rem/1 'Abril Fatface', serif; text-decoration: none; margin-right: auto; }
+.cabecera nav { display: flex; align-items: center; gap: 1.75rem; }
+.cabecera nav a { white-space: nowrap; text-decoration: none; padding-block: .4rem; }
+.cabecera nav a:hover, .cabecera nav a[aria-current] { text-decoration: underline; text-decoration-thickness: 2px; }
+
+.portada { background: var(--rojo); color: var(--papel); overflow: hidden; }
+.portada .ancho { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: end; }
+.portada .texto { display: grid; gap: 2rem; justify-items: start; padding-block: clamp(3rem, 8vw, 6.5rem); }
+.portada h1 { font-size: clamp(3.4rem, 7.6vw, 7rem); line-height: .94; }
+.portada p { font-size: 1.35rem; line-height: 1.4; max-width: 30ch; }
+.escena { display: flex; align-items: flex-end; justify-content: center; padding-top: 2rem; }
+.escena img { width: 62%; height: auto; }
+.escena img:nth-child(1) { width: 34%; margin-right: -9%; }
+.escena img:nth-child(3) { width: 38%; margin-left: -10%; z-index: 1; }
+
+.seccion { padding-block: clamp(3.5rem, 8vw, 6.5rem); }
+.productos { list-style: none; margin: 2.5rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 2.5rem 1.5rem; }
+.productos li { position: relative; display: grid; gap: .4rem; align-content: start; }
+.productos .panel { background: var(--rosa); padding: 2rem; margin-bottom: .75rem; transition: background .2s; }
+.productos .panel img { width: 100%; height: clamp(16rem, 26vw, 22rem); object-fit: contain; }
+.productos li:hover .panel { background: #ffcbd3; }
+.productos h3 { font: 400 1.9rem/1.05 'Abril Fatface', serif; }
+.productos h3 a { text-decoration: none; }
+.productos h3 a::after { content: ''; position: absolute; inset: 0; }
+.productos li:hover h3 a { text-decoration: underline; text-decoration-thickness: 2px; }
+.productos .precio { font: 600 1.25rem/1.4 Outfit, sans-serif; }
+.productos .pendiente { font-size: 1.0625rem; font-weight: 400; }
+
+.dudas { background: var(--rosa); }
+.dudas .ancho { display: grid; grid-template-columns: 5fr 7fr; gap: 2rem 3rem; padding-block: clamp(3.5rem, 8vw, 6rem); }
+.dudas dl { display: grid; gap: 1.75rem; }
+dt { font-size: 1.3rem; font-weight: 600; }
+.dudas dd { max-width: 58ch; margin-top: .25rem; }
+
+.ficha { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 5vw, 5rem); padding-block: 1.5rem 5rem; align-items: start; }
+.foto { background: var(--rosa); }
+.foto img { width: 100%; height: min(42rem, 70vh); object-fit: contain; padding: 2rem; }
+.foto .doble { display: grid; grid-template-columns: 1fr 1fr; }
+.foto .doble img { padding: 2rem .5rem; }
+.foto figcaption { padding: .75rem 1rem; }
+figure { margin: 0; }
+.compra { display: grid; gap: 1.5rem; }
+.compra h1 { font-size: clamp(2.75rem, 5.5vw, 4.75rem); }
+.compra .precio { font-size: 3rem; color: var(--rojo); }
+.compra .precio .pendiente { font: 500 1.35rem/1.5 Outfit, sans-serif; }
+fieldset { border: 0; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: .75rem; }
+legend, .etiqueta { font-weight: 600; margin-bottom: .5rem; padding: 0; display: block; }
+.opcion { position: relative; }
+.opcion input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+.opcion span { display: block; border: 2px solid var(--tinta); border-radius: 99px; padding: .65rem 1.4rem; font-weight: 500; }
+.opcion i { display: inline-block; width: 1.1em; height: 1.1em; border-radius: 50%; border: 1px solid #32060f66; margin-right: .5em; vertical-align: -.18em; }
+.opcion input:checked + span i { border-color: var(--papel); }
+.opcion input:checked + span { background: var(--tinta); color: var(--papel); }
+.opcion input:focus-visible + span { outline: 3px solid var(--rojo); outline-offset: 3px; }
+.cantidad { display: inline-flex; border: 2px solid var(--tinta); border-radius: 99px; }
+.cantidad button { width: 3rem; height: 3rem; border: 0; background: none; color: inherit; font: 500 1.4rem/1 Outfit, sans-serif; cursor: pointer; border-radius: 99px; }
+.cantidad button:hover:not(:disabled) { background: var(--rosa); }
+.cantidad button:disabled { opacity: .35; cursor: default; }
+.cantidad output { min-width: 2rem; text-align: center; align-self: center; font-weight: 600; }
+.datos { border-top: 2px solid; }
+.datos div { display: flex; justify-content: space-between; gap: 1rem 2rem; padding-block: .8rem; border-bottom: 1px solid #32060f40; }
+.datos dt { font-size: 1.125rem; }
+.datos dd { text-align: right; }
+
+.pagina { padding-block: 2.5rem 5rem; display: grid; gap: 2rem; justify-items: start; }
+.pagina h1 { font-size: clamp(3rem, 7vw, 6rem); }
+.lineas { list-style: none; margin: 0; padding: 0; width: 100%; border-top: 2px solid; }
+.lineas li { display: grid; grid-template-columns: 6rem 1fr auto auto; gap: 1rem 2rem; align-items: center; padding-block: 1.25rem; border-bottom: 2px solid; }
+.lineas img { background: var(--rosa); width: 6rem; height: 6rem; object-fit: contain; padding: .5rem; }
+.lineas h2 { font-size: 1.6rem; }
+.detalle { margin-bottom: .2rem; }
+.lineas .precio { font-size: 2rem; min-width: 5rem; text-align: right; }
+.enlace { background: none; border: 0; padding: .3rem 0; font: inherit; color: inherit; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+.total { justify-self: end; display: grid; gap: 1rem; justify-items: end; text-align: right; }
+.total .precio { font-size: 3.5rem; }
+[hidden] { display: none !important; }
+.formulario { display: grid; gap: 1.25rem; width: 100%; max-width: 36rem; }
+.formulario input, .formulario textarea { width: 100%; font: inherit; color: inherit; background: #fff; border: 2px solid var(--tinta); border-radius: 12px; padding: .75rem 1rem; }
+.formulario .boton { justify-self: start; }
+.nota { background: #ffe27a; padding: 1rem 1.25rem; max-width: 36rem; text-align: left; }
+
+.pie { background: var(--tinta); color: var(--papel); padding-block: 2.5rem; }
+.pie .ancho { display: flex; flex-wrap: wrap; gap: .75rem 2rem; align-items: center; }
+
+@media (max-width: 52rem) {
+  .portada .ancho, .dudas .ancho, .ficha { grid-template-columns: 1fr; }
+  .portada .texto { padding-block: 2.5rem 0; gap: 1.5rem; }
+  .escena { padding-top: 0; }
+  .foto img { height: 22rem; padding: 1.25rem; }
+  .lineas li { grid-template-columns: 4.5rem 1fr auto; }
+  .lineas img { width: 4.5rem; height: 4.5rem; }
+  .lineas .cantidad { grid-column: 2; }
+  .detalle { margin-bottom: .2rem; }
+.lineas .precio { grid-column: 3; }
+  .lineas .info { grid-column: 2 / -1; }
+}
+@media (max-width: 36rem) {
+  .cabecera .ancho { flex-wrap: wrap; padding-block: .9rem .6rem; }
+  .cabecera nav { width: 100%; justify-content: space-between; gap: .75rem; font-size: 1.0625rem; }
+  .foto figcaption { font-size: 1rem; }
+  .total { justify-self: stretch; justify-items: stretch; }
+  .lineas li { gap: .75rem 1rem; }
+  .lineas .cantidad button { width: 2.6rem; }
+  .lineas .cantidad output { min-width: 1.5rem; }
+  .detalle { margin-bottom: .2rem; }
+.lineas .precio { font-size: 1.6rem; min-width: 0; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

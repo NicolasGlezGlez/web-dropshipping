@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Producto | Provisional</title>
+  <meta name="description" content="Regalos con rosas que no se marchitan.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="img/oso-rojo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="estilos.css">
+  <script src="productos.js" defer></script>
+  <script src="tienda.js" defer></script>
+</head>
+<body>
+  <p class="aviso">Maqueta: no se puede comprar. El nombre, los precios y los dibujos son provisionales.</p>
+  <header class="cabecera">
+    <div class="ancho">
+      <a class="marca" href="index.html">Provisional</a>
+      <nav aria-label="Principal">
+        <a class="inicio" href="index.html">Inicio</a>
+        <a href="regalos.html">Regalos</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="carrito.html">Carrito (<span data-contador>0</span>)</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="ficha ancho">
+      <figure class="foto">
+        <div id="foto"></div>
+        <figcaption><span class="pendiente">Dibujo provisional</span></figcaption>
+      </figure>
+      <form class="compra" id="compra">
+        <h1>Producto</h1>
+        <p class="precio" id="precio" aria-live="polite"></p>
+        <fieldset id="colores"><legend>Color</legend></fieldset>
+        <fieldset id="formatos"><legend>Formato</legend></fieldset>
+        <div id="zona-cantidad">
+          <span class="etiqueta">Cantidad</span>
+          <div class="cantidad"><button type="button" id="menos" aria-label="Quitar uno">−</button><output id="cantidad">1</output><button type="button" id="mas" aria-label="Añadir uno">+</button></div>
+        </div>
+        <button class="boton" type="submit" id="anadir">Añadir al carrito</button>
+        <div id="texto" style="display:grid;gap:.75rem"></div>
+        <dl class="datos" id="datos">
+          <div><dt>Envío</dt><dd><span class="pendiente">Plazo y precio pendientes</span></dd></div>
+          <div><dt>Devolución</dt><dd>14 días desde que lo recibes</dd></div>
+        </dl>
+      </form>
+    </div>
+    <section class="seccion ancho" style="padding-top:0">
+      <h2>Más regalos</h2>
+      <ul class="productos" data-productos="otros"></ul>
+    </section>
+  </main>
+  <footer class="pie">
+    <div class="ancho">
+      <span class="marca">Provisional</span>
+      <a href="regalos.html">Regalos</a>
+      <a href="contacto.html">Contacto</a>
+      <span class="pendiente">Textos legales pendientes</span>
+    </div>
+  </footer>
+</body>
+</html>

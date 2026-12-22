@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carrito | Provisional</title>
+  <meta name="description" content="Tu carrito.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="img/oso-rojo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="estilos.css">
+  <script src="productos.js" defer></script>
+  <script src="tienda.js" defer></script>
+</head>
+<body>
+  <p class="aviso">Maqueta: no se puede comprar. El nombre, los precios y los dibujos son provisionales.</p>
+  <header class="cabecera">
+    <div class="ancho">
+      <a class="marca" href="index.html">Provisional</a>
+      <nav aria-label="Principal">
+        <a class="inicio" href="index.html">Inicio</a>
+        <a href="regalos.html">Regalos</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="carrito.html" aria-current="page">Carrito (<span data-contador>0</span>)</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="pagina ancho">
+      <h1>Carrito</h1>
+      <div id="vacio" class="pagina" style="padding:0"><p>Todavía no has añadido nada.</p><a class="boton" href="regalos.html">Ver los regalos</a></div>
+      <div id="lleno" class="pagina" style="padding:0;width:100%" hidden>
+        <ul class="lineas" id="lineas"></ul>
+        <div class="total">
+          <p>Total, sin el envío</p>
+          <p class="precio" id="total" aria-live="polite"></p>
+          <button class="boton" id="pagar" type="button">Finalizar compra</button>
+          <p class="nota" id="nota-pago" role="status" hidden>La maqueta termina aquí. En la tienda de verdad, este botón abre el pago de Shopify.</p>
+        </div>
+      </div>
+      <template id="linea"><li><img alt=""><div class="info"><h2></h2><p class="detalle"></p><button class="enlace" type="button">Quitar</button></div><div class="cantidad"><button type="button">−</button><output></output><button type="button">+</button></div><p class="precio"></p></li></template>
+    </div>
+  </main>
+  <footer class="pie">
+    <div class="ancho">
+      <span class="marca">Provisional</span>
+      <a href="regalos.html">Regalos</a>
+      <a href="contacto.html">Contacto</a>
+      <span class="pendiente">Textos legales pendientes</span>
+    </div>
+  </footer>
+</body>
+</html>
